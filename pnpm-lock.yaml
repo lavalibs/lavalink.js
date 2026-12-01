@@ -13,7 +13,7 @@ importers:
         version: 2.5.0
       ws:
         specifier: ^7.4.0
-        version: 7.5.11(bufferutil@3.0.5)(utf-8-validate@4.0.2)
+        version: 7.5.11
     devDependencies:
       '@spectacles/gateway':
         specifier: ^0.10.0
@@ -123,8 +123,8 @@ packages:
   core-util-is@1.0.2:
     resolution: {integrity: sha512-3lqz5YjWTYnW6dlDa5TLaTCcShfar1e40rmcJVwCBJC6mWlFuj0eCHIElmG1g5kyuJ/GD+8Wn4FFCcz4gJPfaQ==}
 
-  cross-spawn@7.0.3:
-    resolution: {integrity: sha512-iRDPJKUPVEND7dHPO8rkbOnPpyDygcDFtWjpeWNCgy8WP2rXcxXL8TskReQl6OrB2G7+UJrags1q15Fudc7G6w==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   decompress-response@3.3.0:
@@ -500,7 +500,7 @@ snapshots:
   core-util-is@1.0.2:
     optional: true
 
-  cross-spawn@7.0.3:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -528,7 +528,7 @@ snapshots:
   env-cmd@10.1.0:
     dependencies:
       commander: 4.1.1
-      cross-spawn: 7.0.3
+      cross-spawn: 7.1.2
 
   erlpack@git+https://git@github.com:discordapp/erlpack.git#2a4c0e832f3cd4e07c92d4baec326a631ed50f59:
     dependencies:
@@ -820,10 +820,7 @@ snapshots:
       bufferutil: 3.0.5
       utf-8-validate: 4.0.2
 
-  ws@7.5.11(bufferutil@3.0.5)(utf-8-validate@4.0.2):
-    optionalDependencies:
-      bufferutil: 3.0.5
-      utf-8-validate: 4.0.2
+  ws@7.5.11: {}
 
   xtend@4.0.2:
     optional: true
